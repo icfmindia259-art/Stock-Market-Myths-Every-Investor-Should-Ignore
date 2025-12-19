@@ -1,0 +1,2 @@
+# Stock-Market-Myths-Every-Investor-Should-Ignore
+Many new investors are held back by common misconceptions, making it essential to understand the stock market myths every investor should ignore. Believing that investing requires enormous capital, that the stock market is purely luck-based, or that quick profits are guaranteed can lead to poor financial decisions and unnecessary losses. In reality
